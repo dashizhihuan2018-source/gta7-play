@@ -4,7 +4,7 @@ Copyright © 2026 Nankong. 保留所有权利
 四牌楼整校精模和植被来自本机东大数字孪生 build 196。本试玩包保留完整几何，纹理和天空已适配网络。
 第三方组件和数据依各自许可使用。
 Microsoft Rocketbox (MIT) Copyright (c) 2020 Microsoft.
-See assets/hero/LICENSE.md, assets/people/Rocketbox-LICENSE.txt and assets/people/NOTICE.txt.
+See static-6bfdab0c3ef3/assets/hero/LICENSE.md, static-6bfdab0c3ef3/assets/people/Rocketbox-LICENSE.txt and static-6bfdab0c3ef3/assets/people/NOTICE.txt.
 HDR panorama and materials from Poly Haven, CC0. https://polyhaven.com/license
 https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky
 https://polyhaven.com/a/asphalt_02
@@ -25,7 +25,7 @@ https://doi.org/10.5281/zenodo.8174931
 https://creativecommons.org/licenses/by/4.0/
 Street context from OpenFreeMap / OpenMapTiles. https://openfreemap.org/ https://openmaptiles.org/
 The cropped and projected building database and inferred planting are supplied separately as
-assets/campus/district.json (ODbL 1.0). See district-sources.json for sources, tiles and exclusions.
+static-6bfdab0c3ef3/assets/campus/district.json (ODbL 1.0). See static-6bfdab0c3ef3/assets/campus/district-sources.json for sources, tiles and exclusions.
 The game adds estimated heights when unspecified, roofs, openings, lighting, vegetation and materials.
 These are artistic interpretations. They are not surveyed details or official campus information.
 

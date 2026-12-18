@@ -2,12 +2,12 @@
   "version": "2.1",
   "build": "3",
   "baseline": "v0.4.178-build196",
-  "release": "68668b690acc383c",
+  "release": "f796ad8730c3e2ca",
   "gameHash": "0b83e4ae33d2ed68404d3f2344ae91feddd65560964e28c18633921dd36e8c46",
   "content": "static-6bfdab0c3ef3",
   "game": "game-df7d490610a27553.js",
-  "entry": "launch-1a9aaa53ab195111.js",
-  "total": 129634892,
+  "entry": "launch-fe90024bf2490560.js",
+  "total": 129635006,
   "packedSize": 113473827,
   "files": {
     "data/70164386d18f64237a2d07fa.bin": {
@@ -242,10 +242,6 @@
       "bytes": 526833,
       "sha256": "68d6a80122dc7f5dd2b3659665977e660b9541e0bb44cb52c1dbac7df92d8f27"
     },
-    "CREDITS.txt": {
-      "bytes": 2785,
-      "sha256": "08919bbabe25a4f245aa64f5f60f062b70d34c6d3da0d9b880993c266505482c"
-    },
     "THREE.txt": {
       "bytes": 1081,
       "sha256": "bfe119ea4fd413f5f7ca3fcd63adb0c4a073ed39daa2fe7d3e6b769e21272601"
@@ -253,6 +249,10 @@
     "blocks.json": {
       "bytes": 17964,
       "sha256": "bf47aa30226aaef5e788ef3290a1af3049d473891626ccee4f8d091741e8aec8"
+    },
+    "CREDITS.txt": {
+      "bytes": 2899,
+      "sha256": "eab68d6c8f861d17544c3b02d52aa3d7f78f366e551e730712b5507727da9906"
     },
     "static-6bfdab0c3ef3/assets/campus/asphalt_02_diff_1k.jpg": {
       "bytes": 731707,
@@ -486,13 +486,13 @@
       "bytes": 24252,
       "sha256": "c7f875617c2924187f6aa8b826807469469388b905584bfd643b6de4fe6dbb7f"
     },
-    "launch-1a9aaa53ab195111.js": {
+    "launch-fe90024bf2490560.js": {
       "bytes": 13265,
-      "sha256": "1a9aaa53ab1951110172d91702ae9bd61b1ac07554484025ac693b7928dce223"
+      "sha256": "fe90024bf2490560a8560fbc1162e3f726b1a66439c9dfd4990ba86d8d557a70"
     },
     "index.html": {
       "bytes": 4320,
-      "sha256": "752c6c4d4cccd94889c1d0ff1de3da093520400e554418be9ec75a79ebbe7bde"
+      "sha256": "1577ca95e5aae7726c045c9a70cedf336a6a0089e0486673ff35efd91b09517f"
     },
     ".nojekyll": {
       "bytes": 0,

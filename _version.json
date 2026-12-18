@@ -1,13 +1,13 @@
 {
-  "version": "2.1",
-  "build": "3",
+  "version": "2.1.1",
+  "build": "4",
   "baseline": "v0.4.178-build196",
-  "release": "95e9294aa964f288",
-  "gameHash": "0b83e4ae33d2ed68404d3f2344ae91feddd65560964e28c18633921dd36e8c46",
+  "release": "24b25c4281beebf6",
+  "gameHash": "6429db952ff30706031345768113662480c52992b053a331045faf2843651db3",
   "content": "static-6bfdab0c3ef3",
-  "game": "game-df7d490610a27553.js",
-  "entry": "launch-ad14873e5022139e.js",
-  "total": 129661445,
+  "game": "game-1840d48b7fcb40b2.js",
+  "entry": "launch-bff39e5b3b8ad7d3.js",
+  "total": 129662648,
   "packedSize": 113473827,
   "files": {
     "data/70164386d18f64237a2d07fa.bin": {
@@ -486,9 +486,9 @@
       "bytes": 1371,
       "sha256": "6ed9015c683830777c6bc81a2ea8f7d577b42a9f74707b1ef9de15cfb1cb6238"
     },
-    "game-df7d490610a27553.js": {
-      "bytes": 4531174,
-      "sha256": "df7d490610a275530be3550b481cccd00614bf9d57c727673b3f070f095d607b"
+    "game-1840d48b7fcb40b2.js": {
+      "bytes": 4532377,
+      "sha256": "1840d48b7fcb40b2c828db1b594f9b07c0ace8544b5f1c4543de8f142a4ff085"
     },
     "cover-b7de07af9865.webp": {
       "bytes": 295970,
@@ -498,13 +498,13 @@
       "bytes": 24910,
       "sha256": "dfe566a2cfff8f1168b83d8b80899d0b8e8307ba294bb0d5f45433391891b6c1"
     },
-    "launch-ad14873e5022139e.js": {
+    "launch-bff39e5b3b8ad7d3.js": {
       "bytes": 13311,
-      "sha256": "ad14873e5022139e8bed9a1899b7a2da8bf8326652e6e4922aeae0e4c40bd50a"
+      "sha256": "bff39e5b3b8ad7d3a047177657d57e92b05fc03af9294bf7ffd859ec19a6db2e"
     },
     "index.html": {
-      "bytes": 4434,
-      "sha256": "1da8122e0b2a473d533cd00b4f428e3255b98944c96252b44d00040515d26585"
+      "bytes": 4436,
+      "sha256": "68535cba048e2602b6fca474e3511ed1e07d2db48884cdbb3520666fe48b0c40"
     },
     ".nojekyll": {
       "bytes": 0,

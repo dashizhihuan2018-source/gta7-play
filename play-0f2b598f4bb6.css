@@ -736,6 +736,8 @@ body:not([data-state=ready])::before{content:"";position:fixed;inset:0;backgroun
 #launch:after,#cover #start:after{content:'⟶';float:right;font-size:21px;line-height:1}
 #launch:not(:disabled):hover,#cover #start:enabled:hover{background:#ffe293;transform:translateY(-2px)}
 #launch:disabled{opacity:1;color:#ebd99f;background:#152330ed;box-shadow:inset 0 0 0 1px #ffca5470;cursor:progress}
+body:is([data-state=paused],[data-state=failed]) #launch:enabled{opacity:1;transition:none;color:#10202a;background:var(--gold)}
+body:is([data-state=paused],[data-state=failed]) #hint{color:#ffe49e}
 #launch:disabled:after{content:'';width:15px;height:15px;border:2px solid #ffca5460;border-top-color:var(--gold);border-radius:50%;animation:spin 1s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
 #how,#reset{font-size:14px;color:#faf7e9;letter-spacing:.08em;display:inline-flex;align-items:center;gap:.65em;margin:0;padding:11px 0}

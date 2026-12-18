@@ -1,0 +1,90 @@
+/* Copyright © 2026 Nankong. 保留所有权利 */
+:root{color-scheme:dark;background:#101f2b;color:#fff4e1;--gold:#ffca54;font:15px/1.55 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}
+*{box-sizing:border-box}
+body{margin:0;display:grid;grid-template-rows:70px minmax(0,1fr) 40px;height:100vh;height:100dvh}
+button,select,a,[data-cell]{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+a,button{color:inherit;background:none;border:none;font:inherit;text-decoration:none;cursor:pointer}
+:focus-visible{outline:2px solid #74e9c7;outline-offset:3px}
+header,footer{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:0 clamp(18px,2.8vw,42px)}
+header{border-bottom:1px solid #d6f5ff1f}
+.mark{display:flex;align-items:center;font:1000 italic 25px/1.1 "Arial Black",Arial,sans-serif;letter-spacing:-.08em;white-space:nowrap}
+.mark i{width:21px;height:16px;display:inline-block;background:repeating-linear-gradient(-62deg,#ffca54 0 4px,transparent 4px 8px);margin-right:9px}
+.mark em,.stamp,.back span{color:var(--gold)}
+.mark b{font:650 15px/1.1 sans-serif;margin-left:10px;letter-spacing:.14em}
+#courses{height:100%;display:flex;align-items:stretch;gap:clamp(10px,2.1vw,38px)}
+#courses button{padding:3px 0 0;border-bottom:3px solid transparent;font-size:14px;white-space:nowrap;color:#aec4cb}
+#courses strong{margin-right:8px;font:600 12px/1 monospace;color:#83aaad}
+#courses button:hover,#courses button[aria-current=step],#courses button[aria-current=step] strong{color:var(--gold);border-bottom-color:var(--gold)}
+.back{font-size:14px;white-space:nowrap}
+.back span{font-size:17px}
+#course-select{display:none}
+footer{border-top:1px solid #d6f5ff1a;font-size:11px;letter-spacing:.045em;color:#adc5d0}
+#sheet{position:relative;min-height:0}
+#sheet .seuStudio,.jury{display:grid;grid-template-columns:minmax(0,1fr) clamp(337px,32vw,492px);height:100%}
+#sheet .seuStudio [data-cell]:focus-visible .seu-outline{opacity:1}
+#sheet .seuStudio button{border-radius:4px}
+#sheet .seuStudio small{color:inherit}
+#sheet .seuStudio aside,.jury aside{padding:clamp(20px,2.75vw,50px);gap:clamp(12px,2.05vh,28px)}
+#sheet .seu-ch,.stamp{letter-spacing:.13em;font-size:12px;font-weight:600}
+#sheet .seu-title,.jury h1{font-size:clamp(28px,2.8vw,49px);font-weight:700;line-height:1.16;letter-spacing:.02em;margin:0}
+#sheet .seu-desc,.jury p{font-size:clamp(15px,1.12vw,18px);line-height:1.78}
+#sheet .seu-req{padding:16px 0 5px;border-top:1px solid #e6faff1a}
+#sheet .seu-end{position:sticky;bottom:-2px;background:#101f2b;padding-top:5px}
+#sheet .seuStudio aside{background:#101f2b}
+#sheet .seuStudio .seu-note{line-height:1.7}
+#sheet .seu-status{font-size:13px}
+.jury section{display:grid;place-items:center;background:radial-gradient(#72929c47 .9px,transparent 1px) 50% 50%/18px 18px,radial-gradient(ellipse,#2a4653,#112430)}
+.jury section svg{height:90%;width:92%}
+.jury aside{display:flex;flex-direction:column;justify-content:center;overflow:auto}
+.jury .score{font:750 clamp(60px,7vw,105px)/1.1 Helvetica,sans-serif;letter-spacing:-.06em;color:var(--gold)}
+.jury small{font-size:21px}
+.jury p{font-size:15px;margin:0;color:#c6d9df}
+.result-actions{display:flex;gap:10px;margin-top:12px}
+.result-actions>*{display:inline-block;border:1px solid #ffffff33;border-radius:4px;padding:10px 16px;}
+#next,#campus{background:var(--gold);color:#102631;font-weight:700;flex:1;text-align:center}
+@media(max-height:785px){
+ body{grid-template-rows:54px minmax(0,1fr) 33px}
+ #sheet .seuStudio aside,.jury aside{padding:18px 22px;gap:9px}
+ #sheet .seu-req{padding:10px 0 2px;gap:5px}
+ #sheet .seuStudio .seu-note{line-height:1.45}
+}
+@media(max-width:1020px){
+ #courses{display:none}
+ #course-select{display:block;font:600 14px/1.5 sans-serif;color:var(--gold);background:#192f3e;border-radius:5px;border:1px solid #aec4cb40;padding:7px 5px;max-width:46vw}
+ #sheet .seuStudio section{padding:14px}
+ #sheet .seuStudio button{padding:8px 10px}
+}
+@media(max-width:760px),(max-height:540px){
+ body{height:auto;min-height:100dvh;grid-template-rows:54px auto auto}
+ header,footer{padding:0 12px;gap:6px}
+ .mark{font-size:20px}
+ .mark b{display:none}
+ .mark i{margin-right:6px;width:13px;height:14px}
+ .back{font-size:12px}
+ #sheet .seuStudio,.jury{position:relative;grid-template-columns:1fr;height:auto;grid-template-rows:auto auto}
+ #sheet .seuStudio section,.jury section{height:max(340px,48dvh);padding:10px 10px 12px;gap:7px}
+ #sheet .seu-board{overflow:hidden}
+ #sheet .seu-board svg{transform:scale(1.12)}
+ #sheet .seuStudio nav{gap:5px}
+ #sheet .seuStudio nav b{font-size:0;letter-spacing:0}
+ #sheet .seuStudio nav b:before{content:"6 m × 6 m";font-size:11px}
+ #sheet .seuStudio button{padding:7px 10px;font-size:13px}
+ #sheet .seuStudio .seu-tools button{padding:7px 9px;gap:5px}
+ #sheet .seu-tools small{font-size:11px}
+ #sheet .seuStudio .seu-status{font-size:12px}
+ #sheet .seuStudio aside,.jury aside{padding:16px 20px 14px;gap:9px;overflow:visible}
+ #sheet .seu-ch{font-size:11px}
+ #sheet .seu-title,.jury h1{font-size:25px}
+ #sheet .seuStudio .seu-desc,.jury p{font-size:14px;line-height:1.6}
+ #sheet .seuStudio .seu-req{font-size:13px;gap:4px}
+ #sheet .seuStudio .seu-cost{font-size:14px}
+ #sheet .seuStudio .seu-note{font-size:12px;line-height:1.5}
+ #sheet .seuStudio .seu-end{position:static;bottom:auto;padding:8px 0}
+ #sheet .seuStudio .seu-end button{padding:11px;font-size:14px}
+ footer{align-items:flex-start;flex-direction:column;gap:4px;padding:10px 20px calc(12px + env(safe-area-inset-bottom));font-size:10px}
+}
+@media(max-width:365px){
+ #sheet .seuStudio nav b:before{content:"6 m"}
+ #sheet .seuStudio .seu-tools button{padding:6px 7px}
+ .mark i{display:none}
+}

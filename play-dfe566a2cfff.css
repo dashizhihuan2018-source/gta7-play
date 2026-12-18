@@ -788,3 +788,16 @@ footer a,#guide a{color:inherit;text-underline-offset:4px}
   #device{display:none}
 }
 @media(prefers-reduced-motion:reduce){#launch:disabled:after{animation:none}}
+
+#workshop-link{display:inline-flex;align-items:center;margin-top:17px;padding:6px 0 5px;font-size:13px;letter-spacing:.055em;text-decoration:none;color:#d6e7e6;border-bottom:1px solid #b8d7ce6e}
+#workshop-link span{font-weight:650;color:var(--mint);font-size:14px}
+#workshop-link:hover,#workshop-link:focus{color:var(--gold);border-color:var(--gold)}
+@media(max-width:760px) and (orientation:portrait){
+ #workshop-link{margin-top:12px;padding:8px 0}
+ #cover .brand{bottom:17%}
+}
+@media(max-height:590px) and (orientation:landscape){
+ #workshop-link{margin-top:3px;padding:3px 0;font-size:11px}
+ #workshop-link span{font-size:12px}
+ #cover .brand{top:50%}
+}

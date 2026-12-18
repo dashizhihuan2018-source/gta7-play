@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; connect-src 'self' blob: data:; media-src 'self' blob: data:; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="description" content="在四牌楼校区完成五次建筑设计，骑车、摄影，从新生走到世界建筑大奖。原创单人校园游戏，适合电脑键鼠试玩。">
+<link rel="preload" as="image" href="cover-b7de07af9865.webp">
+<title>GTA7 东南 · 建筑大师之路</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="play-c7f875617c29.css" />
+  </head>
+  <body data-state="idle">
+    <canvas id="view"></canvas>
+    <main id="cover">
+      <div class="topline"><i></i> NANJING　｜　四牌楼校区<span>网页试玩　/　V2.1</span></div>
+      <section class="brand">
+        <div class="eyebrow">SOUTHEAST　 /　 ARCHITECTURE</div>
+        <div class="mark">GTA<em>7</em></div>
+        <h1>东南<span>建筑大师之路</span></h1>
+        <p>从南门的第一张草图，到世界建筑大奖。</p>
+        <div class="launch-row"><button id="launch" disabled>开始试玩</button><button id="start" disabled>载入校园…</button>
+        <span id="loadbar" hidden></span>
+        <button id="reset" hidden>重新入学</button><button id="how"><svg aria-hidden="true" viewBox="0 0 24 18" fill="none" stroke="currentColor" stroke-width="1.45"><rect x="1" y="2" width="22" height="14" rx="2"/><path d="M4 6h2m2 0h2m2 0h2m2 0h3M4 9h2m2 0h2m2 0h2m2 0h3M7 12h10"/></svg>操作说明</button></div><span id="traffic" role="status" hidden></span><span id="hint" role="status">需要启用 JavaScript 及 WebGL 2</span><span id="device">本版使用键盘和鼠标，建议在电脑上打开。</span>
+      </section>
+      <footer>
+        <span>Copyright © 2026 Nankong. 保留所有权利</span><span>独立创作　·　剧情虚构　　　© OpenStreetMap contributors</span>
+      <a href="CREDITS.txt" id="credits" target="_blank" rel="noopener">素材与许可 ↗</a></footer>
+    </main>
+    <div id="hud" hidden>
+      <div class="mission" id="mission"></div>
+      <div id="tools">
+        <button data-do="map">地图 <kbd>M</kbd></button
+        ><button data-do="rooms">室内 <kbd>I</kbd></button><button data-do="camera">摄影 <kbd>C</kbd></button><button data-do="book">作品集 <kbd>P</kbd></button
+        ><button data-do="pause">暂停 <kbd>esc</kbd></button>
+      </div>
+      <button id="returnVisit" hidden data-do="letters"></button>
+      <div id="way"></div>
+      <div id="radar" data-do="map">
+        <canvas id="mini" width="400" height="400"></canvas>
+        <div id="loc"></div>
+      </div>
+      <div id="controls">
+        <kbd>WASD</kbd> 移动　 <kbd>⇧</kbd> 跑步　 拖动视角　 <kbd>B</kbd> 骑车　 <kbd>F</kbd> 自动寻路
+      </div>
+      <button id="enterBuilding" data-do="entrance" hidden></button>
+      <button id="action" data-do="act"></button>
+    </div>
+    <div id="panel" hidden></div>
+    <div id="toast"></div>
+    <dialog id="guide" aria-labelledby="guide-title"><section><button id="close-help" aria-label="关闭">×</button><div class="eyebrow">四牌楼　 /　 新生指南</div><h2 id="guide-title">从南门报到开始</h2><p>按 F 跟随金色路标，到林老师身边按 E。接着去梧桐大道，为雨中的同学设计第一座雨亭。</p><dl><dt>W A S D</dt><dd>移动，按住 Shift 跑步</dd><dt>拖动 / 滚轮</dt><dd>环视 / 调整距离</dd><dt>F　E</dt><dd>自动寻路 / 互动</dd><dt>B　V</dt><dd>骑车 / 切换视角</dd><dt>M　I</dt><dd>校车地图 / 进入室内</dd><dt>C　P</dt><dd>摄影 / 打开作品集</dd><dt>Esc</dt><dd>暂停、画质、保存与返回</dd></dl><p>建议使用电脑、键盘和新版 Chrome。加载需要 WebGL 2。进度保存在当前浏览器，清除网站数据会移除存档。卡顿时可按 Esc 选择「流畅」。</p></section></dialog><script defer src="launch-1a9aaa53ab195111.js" integrity="sha256-GpqqU6sZUREBctkXAq6b1hsawHVUSEAlrGk7eSjc4iM="></script>
+  </body>
+</html>

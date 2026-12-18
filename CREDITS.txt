@@ -1,0 +1,49 @@
+GTA7 东南 · 建筑大师之路
+Copyright © 2026 Nankong. 保留所有权利
+原创网页版，校园学习游戏。人物、奖项与情节均为虚构。与商业游戏及学校官方无关联。
+四牌楼整校精模和植被来自本机东大数字孪生 build 196。本试玩包保留完整几何，纹理和天空已适配网络。
+第三方组件和数据依各自许可使用。
+Microsoft Rocketbox (MIT) Copyright (c) 2020 Microsoft.
+See assets/hero/LICENSE.md, assets/people/Rocketbox-LICENSE.txt and assets/people/NOTICE.txt.
+HDR panorama and materials from Poly Haven, CC0. https://polyhaven.com/license
+https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky
+https://polyhaven.com/a/asphalt_02
+https://polyhaven.com/a/rough_plaster_03
+https://polyhaven.com/a/grass_path_2
+https://polyhaven.com/a/concrete_wall_007
+Map data © OpenStreetMap contributors, Open Database License 1.0
+https://www.openstreetmap.org/copyright
+Building footprints are included separately in the source file blocks.json (ODbL 1.0).
+Three.js (MIT) see THREE.txt
+
+周边城市轮廓、道路与估绘配景
+© OpenStreetMap contributors, Overture Maps Foundation. Open Database License (ODbL) 1.0.
+https://docs.overturemaps.org/attribution/
+https://opendatacommons.org/licenses/odbl/1-0/
+East Asian Buildings by Qian Shi et al., via Overture. CC BY 4.0.
+https://doi.org/10.5281/zenodo.8174931
+https://creativecommons.org/licenses/by/4.0/
+Street context from OpenFreeMap / OpenMapTiles. https://openfreemap.org/ https://openmaptiles.org/
+The cropped and projected building database and inferred planting are supplied separately as
+assets/campus/district.json (ODbL 1.0). See district-sources.json for sources, tiles and exclusions.
+The game adds estimated heights when unspecified, roofs, openings, lighting, vegetation and materials.
+These are artistic interpretations. They are not surveyed details or official campus information.
+
+配音由本机 Qwen3-TTS VoiceDesign 及 Base 合成。使用自创人物音色，未使用真人参考录音。
+声音、口型及人物均为游戏表现。环境音效与音乐由游戏内 Web Audio 合成。
+
+交通工具模型（网页适配含纹理压缩）
+folding_bike
+bkarc (https://sketchfab.com/bkarc)
+https://sketchfab.com/3d-models/folding-bike-427e654688434a66b49b9339cc3334c9
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+- NISSAN MICRA -
+Nissan France (https://sketchfab.com/NissanFR)
+https://sketchfab.com/3d-models/nissan-micra-66aa00a8fd2c44498d1541c399df3673
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Old red bicycle
+patrakeevasveta (https://sketchfab.com/patrakeevasveta)
+https://sketchfab.com/3d-models/old-red-bicycle-577376dfd2f142359dbac143a49a2489
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
